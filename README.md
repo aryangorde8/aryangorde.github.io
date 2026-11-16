@@ -1,3 +1,7 @@
+> **Archived.** This was my portfolio until November 2026. The current site is
+> [www.aryangorde.com](https://www.aryangorde.com), and its source is
+> [aryangorde6/aryangorde.com](https://github.com/aryangorde6/aryangorde.com).
+
 # aryangorde.com
 
 Personal portfolio for Aryan Gorde — backend & full-stack developer.
